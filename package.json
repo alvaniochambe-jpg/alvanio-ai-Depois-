@@ -1,0 +1,12 @@
+{
+  "name": "alvanio-ai",
+  "version": "1.0.0",
+  "description": "Alvanio AI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "openai": "^4.80.0"
+  }
+}
